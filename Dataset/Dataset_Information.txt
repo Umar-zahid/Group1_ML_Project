@@ -1,0 +1,11 @@
+Dataset: Bank Marketing (bank-full.csv)
+Source: https://archive.ics.uci.edu/dataset/222/bank+marketing
+Original ZIP supplied by student: bank.zip
+Rows: 45211
+Columns: 17 (16 inputs + y target)
+Prediction target: y (yes/no, term deposit subscription)
+Delimiter: semicolon
+Positive cases: 5289; negative cases: 39922
+Pre-call prediction excludes duration (15 remaining inputs).
+Note: unknown categorical entries are not missing pandas NaNs.
+Original attribution: S. Moro, P. Cortez and P. Rita, Decision Support Systems, 2014, DOI: 10.1016/j.dss.2014.03.001
